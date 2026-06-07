@@ -1,0 +1,22 @@
+# Visual Studio local settings
+.vs/
+*.vcxproj.user
+
+# Build outputs
+x64/
+Debug/
+Release/
+SummerGame/x64/
+SummerGame/Debug/
+SummerGame/Release/
+
+# Compiler and linker intermediates
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.recipe
+*.log
+*.lastbuildstate
+unsuccessfulbuild
